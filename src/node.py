@@ -1,4 +1,5 @@
-from objective import Objective
+from __future__ import annotations
+from objective import Objective, create_objective
 
 class Node:
     def __init__(self, obj: Objective):
